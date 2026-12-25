@@ -12,17 +12,21 @@ import Contact from './components/sections/Contact.vue';
 </script>
 
 <template>
-  <div class="min-h-screen bg-gray-50 text-gray-800 font-sans">
+  <div class="bg-white text-base text-ink font-sans">
+    <a href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-60 focus:bg-white focus:px-4 focus:py-2">
+      Skip to content
+    </a>
     <Header />
-    <Hero />
-    <About />
-    <Skills />
-    <Education />
-    <Journey />
-    <Project />
-    <Contact />
+    <main id="main" tabindex="-1" class="outline-none">
+      <Hero />
+      <Project />
+      <Journey />
+      <Skills />
+      <Education />
+      <About />
+      <Contact />
+    </main>
     <Footer />
   </div>
 </template>
-
-<style scoped></style>

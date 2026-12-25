@@ -1,4 +1,15 @@
+// Newest first. Add `client` when the workplace differs from the employer, as in outsourcing.
 export const experiences = [
+  {
+    type: "Contract",
+    position: "Junior Developer",
+    company: "PT Swadharma Duta Data",
+    client: "PT Bank Negara Indonesia (BNI)",
+    period: "Aug 2026 - Present",
+    description:
+      "Developing a transaction banking system for customer onboarding",
+    technologies: ["Java", "Spring Boot", "Oracle Database"],
+  },
   {
     type: "Internship",
     position: "Web Developer Intern",
@@ -6,7 +17,7 @@ export const experiences = [
     period: "Oct 2022 - Dec 2022",
     description:
       "Contributed to the development of the company profile website by collaborating with the team to implement and finalize core website features.",
-    technologies: ["HTML", "Javascript", "CSS", "Boostrap"],
+    technologies: ["HTML", "JavaScript", "CSS", "Bootstrap"],
   },
   {
     type: "Internship",
@@ -23,14 +34,14 @@ export const publications = [
   {
     type: "Journal Paper",
     title:
-      "Optimasi Performa Aplikasi Mobile dengan Penerapan Paging dan Infinte Scroll Menggunakan BLOC di Flutter",
+      "Optimasi Performa Aplikasi Mobile dengan Penerapan Paging dan Infinite Scroll Menggunakan BLOC di Flutter",
     journal: "Jurnal Informatika dan Teknik Elektro Terapan",
     accreditation: "Sinta 5",
     authors: "Muhammad Hadi Royan Firdaus, Rini Mayasari, Riza Ibnu Adam",
     year: "Published Jan 2026",
     description:
       "This research analyzes mobile app performance optimization in Flutter using paging and infinite scroll with Bloc state management. The results show significant improvements in data loading time and memory efficiency by loading data incrementally, while maintaining stable responsiveness for large datasets.",
-    keywords: ["Flutter", "Paging", "Infinte Scroll", "Mobile App"],
+    keywords: ["Flutter", "Paging", "Infinite Scroll", "Mobile App"],
     link: "https://doi.org/10.23960/jitet.v14i1.8661",
   },
 ];

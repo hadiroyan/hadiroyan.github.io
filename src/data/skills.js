@@ -1,7 +1,7 @@
 export const skills = [
   {
     name: "Backend Development",
-    skills: ["Java", "Spring Boot", "Spring MVC", "Spring JPA", "RESTfull API"],
+    skills: ["Java", "Spring Boot", "Spring MVC", "Spring JPA", "RESTful API"],
   },
   {
     name: "Databases",
@@ -14,7 +14,7 @@ export const skills = [
 ];
 
 export const tools = [
-  "Git / Github",
+  "Git / GitHub",
   "Postman",
   "Maven",
   "Gradle",
