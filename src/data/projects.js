@@ -1,5 +1,5 @@
-// Set to "https://hadrolabs.id" once that site is live. Projects with a slug then link to their page there.
-export const hadrolabsUrl = "";
+// Projects with a slug link to their page on this site, the others to GitHub.
+export const hadrolabsUrl = "https://hadrolabs.id";
 
 export const retailhub = {
   title: "RetailHub",
@@ -39,20 +39,6 @@ export const projects = [
       "An Android stock app for small shops that reads expiry dates with the camera.",
     tags: ["Android", "Kotlin", "CameraX", "Retrofit"],
     githubUrl: "https://github.com/hadiroyan/warung-pintar",
-  },
-  {
-    title: "Story App",
-    description:
-      "An Android app for sharing photo stories and seeing where they were posted.",
-    tags: ["Android", "Kotlin", "Paging 3", "Google Maps"],
-    githubUrl: "https://github.com/hadiroyan/story-app-android",
-  },
-  {
-    title: "School Management API",
-    description:
-      "A REST API for students and courses, linked many-to-many in MySQL.",
-    tags: ["Java", "Spring Boot", "Spring Data JPA", "MySQL"],
-    githubUrl: "https://github.com/hadiroyan/spring-boot-rest-api-mysql",
   },
   // {
   //   title: "Open Music API",

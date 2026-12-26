@@ -24,4 +24,4 @@ git reset HEAD~1
 ## Notes
 
 - Build output goes to gh-pages branch
-- Live site: https://hadiroyan.github.io
+- Live site: https://hadiroyan.my.id

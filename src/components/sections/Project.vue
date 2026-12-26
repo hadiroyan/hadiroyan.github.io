@@ -18,7 +18,7 @@
             </article>
 
             <!-- Other projects -->
-            <div class="border-t-2 border-ink/10 pt-10 grid gap-x-16 gap-y-10 md:grid-cols-2">
+            <div class="border-t-2 border-ink/10 pt-10 grid gap-x-12 gap-y-10 md:grid-cols-3">
                 <article v-for="project in projects" :key="project.title">
                     <h3 class="text-xl font-bold mb-2">{{ project.title }}</h3>
                     <p class="mb-2">{{ project.description }}</p>
@@ -34,9 +34,8 @@
                     <h3 class="text-2xl font-bold mb-2">See more on Hadrolabs</h3>
                     <p>More projects, with screenshots, how they work and how to install them.</p>
                 </div>
-                <a v-if="hadrolabsUrl" :href="hadrolabsUrl" target="_blank" rel="noopener noreferrer"
+                <a :href="hadrolabsUrl" target="_blank" rel="noopener noreferrer"
                     class="rounded-lg bg-cobalt text-white font-semibold px-6 py-3 hover:bg-ink">Visit hadrolabs.id</a>
-                <p v-else class="text-slate">hadrolabs.id, coming soon</p>
             </div>
         </div>
     </section>
@@ -48,7 +47,6 @@ import Screenshot from '../cards/Screenshot.vue';
 
 const linkClass = 'inline-block py-1 font-semibold text-cobalt underline underline-offset-4 hover:text-ink';
 
-const onHadrolabs = (project) => hadrolabsUrl && project.slug;
-const projectUrl = (project) => onHadrolabs(project) ? `${hadrolabsUrl}/${project.slug}` : project.githubUrl;
-const linkLabel = (project) => onHadrolabs(project) ? 'View details' : 'Source code';
+const projectUrl = (project) => project.slug ? `${hadrolabsUrl}/${project.slug}` : project.githubUrl;
+const linkLabel = (project) => project.slug ? 'View details' : 'Source code';
 </script>
